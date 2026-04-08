@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36623.8 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactsManegement", "ContactsManegement.csproj", "{73A70ED8-E9F3-43ED-9FBB-5C1BAF7A16A5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTestProject1", "..\UnitTestProject1\UnitTestProject1.csproj", "{F10B2956-9921-4F78-BCFB-A4BB1A787103}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{73A70ED8-E9F3-43ED-9FBB-5C1BAF7A16A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{73A70ED8-E9F3-43ED-9FBB-5C1BAF7A16A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{73A70ED8-E9F3-43ED-9FBB-5C1BAF7A16A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F10B2956-9921-4F78-BCFB-A4BB1A787103}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F10B2956-9921-4F78-BCFB-A4BB1A787103}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F10B2956-9921-4F78-BCFB-A4BB1A787103}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F10B2956-9921-4F78-BCFB-A4BB1A787103}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -2,9 +2,11 @@
 using System.Windows.Forms;
 using System.Collections.Generic;
 using System.Linq;
+using System.Diagnostics;
 
 namespace ContactsManegement
 {
+    [DebuggerDisplay("{" + nameof(GetDebuggerDisplay) + "(),nq}")]
     public partial class ContactForm : Form
     {
         private ContactManager contactManager;
@@ -97,12 +99,9 @@ namespace ContactsManegement
             }
         }
 
-        [STAThread]
-        static void Main()
+        private string GetDebuggerDisplay()
         {
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new ContactForm());
+            return ToString();
         }
     }
 }
